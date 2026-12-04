@@ -132,6 +132,12 @@ flowchart TD
 - Multi-computer automation
 - Enhanced screen understanding
 
+## 🎥 AURA Project Demo
+
+Watch the complete AURA Assistant Demo:
+
+[▶ Watch AURA Demo Video](https://drive.google.com/drive/folders/1dxLAMtsujh6Gj4QkeIUcJKakgNCBBNA0?usp=sharing)
+
 ## Author
 
 **Harshad Jadhav**
