@@ -101,6 +101,27 @@ python main.py
 
 The goal of AURA is to explore how Agentic AI can make computer interaction more accessible, intelligent, and efficient through voice-based interaction, memory, and automation.
 
+
+## System Architecture
+
+AURA follows a modular architecture where voice input is processed, interpreted by the AI engine, and connected to supported actions.
+
+```mermaid
+flowchart TD
+    A[User Voice Input] --> B[Audio Processing]
+    B --> C[Wake Word Detection]
+    C --> D[AURA Core]
+    D --> E[Gemini AI]
+    E --> F[Action Selection]
+    F --> G[Action Modules]
+    G --> H[Memory Management]
+    G --> I[Desktop / Browser Actions]
+    H --> J[Response Generation]
+    I --> J
+    J --> K[Voice / UI Response]
+```
+
+
 ## Future Scope
 
 - Advanced multi-agent architecture
